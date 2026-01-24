@@ -1,6 +1,6 @@
 import User from '../models/user.models.js';
 import jwt from "jsonwebtoken";
-
+import { sendOTP } from '../utils/generateOTP.js';
 
 const signToken = (user) => jwt.sign(
     {
@@ -29,23 +29,25 @@ export const loginUser = (req, res) => {
 };
 
 export const signupUser = async (req, res) => {
-    try{
-        const { name, email, passwordHash} = req.body;
-        
+    try {
+        const { name, email, passwordHash } = req.body;
+
         if (!name || !email || !passwordHash) {
             return res.status(400).json({ message: "Missing required fields" });
         }
-        
+
         const newUser = await User.create({ name, email, password: passwordHash });
-        
         if (!newUser) {
             return res.status(500).json({ message: "Failed to create user" });
         }
-        
+
+        // Send OTP to user's email for verification
+        await sendOTP(newUser.userId || newUser._id, newUser.email);
+
         const token = signToken(newUser);
-        
+
         res.status(201).json({
-            message: "User registered successfully",
+            message: "User registered successfully. OTP sent to email.",
             token,
             user: {
                 userId: newUser.userId || newUser._id,
@@ -57,3 +59,20 @@ export const signupUser = async (req, res) => {
         res.status(500).json({ message: "Error registering user", error: error.message });
     }
 };
+
+export const verifyOTP=async (req, res) => {
+  const { userId, otp } = req.body;
+  if (!userId || !otp) {
+    return res.status(400).json({ message: 'userId and otp are required' });
+  }
+  const result = await verifyOTP(userId, otp);
+  if (result.valid) {
+    // Mark user as verified
+    await User.findOneAndUpdate(
+      { userId },
+      { isEmailVerified: true }
+    );
+    return res.status(200).json({ message: 'Email verified successfully' });
+  }
+  return res.status(400).json({ message: 'Invalid or expired OTP' });
+}

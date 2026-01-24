@@ -10,18 +10,4 @@ const transporter = nodemailer.createTransport({
   },
 });
 
-// Send an email using async/await
-const sendEmail=async () => {
-  try{
-    const info = await transporter.sendMail({
-    from: `"VidyarthMitra" <${process.env.EMAIL_USER}>`,
-    to: "shubh@gmail.com",
-    subject: "Hello ✔",
-    text: "Hello world?", // Plain-text version of the message
-    html: "<b>Hello world?</b>", // HTML version of the message
-  });
-}
-catch(err){
-    console.log("Error sending email: ",err);
-}
-}
+export default transporter;
