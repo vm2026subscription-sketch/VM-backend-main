@@ -1,4 +1,4 @@
-import { redis } from '../config/redis.js';
+import { redis, connectRedis } from '../config/redis.js';
 import transporter from '../config/email.js';
 
 const OTPEXPIRY = 300; // 5 minutes
@@ -6,12 +6,15 @@ const OTPEXPIRY = 300; // 5 minutes
 const generateOTP = () =>
   Math.floor(100000 + Math.random() * 900000).toString();
 
+
 // Send OTP: generates, stores in Redis, and sends email
 export const sendOTP = async (userId, email) => {
   const otp = generateOTP();
   try {
+    await connectRedis();
     // Store OTP in Redis with expiry
     await redis.set(`otp:${userId}`, otp, 'EX', OTPEXPIRY);
+    console.log(`Generated OTP for user ${userId}: ${otp}`);
 
     // Send OTP via email
     await transporter.sendMail({
@@ -21,6 +24,7 @@ export const sendOTP = async (userId, email) => {
       text: `Your OTP code is: ${otp}`,
       html: `<b>Your OTP code is: ${otp}</b>`
     });
+    console.log(`OTP sent to ${email} for user ${userId}`);
     return { success: true };
   } catch (err) {
     console.error('Error sending OTP:', err);
@@ -28,9 +32,12 @@ export const sendOTP = async (userId, email) => {
   }
 };
 
+
+
 // Verify OTP: checks if OTP matches for userId
 export const verifyOTP = async (userId, otp) => {
   try {
+    await connectRedis();
     const storedOtp = await redis.get(`otp:${userId}`);
     if (storedOtp && storedOtp === otp) {
       await redis.del(`otp:${userId}`); // Remove OTP after successful verification

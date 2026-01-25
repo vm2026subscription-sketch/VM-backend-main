@@ -1,6 +1,7 @@
 import User from '../models/user.models.js';
 import jwt from "jsonwebtoken";
-import { sendOTP } from '../utils/generateOTP.js';
+import { verifyOTP,sendOTP } from '../utils/generateOTP.js';
+
 
 const signToken = (user) => jwt.sign(
     {
@@ -60,7 +61,7 @@ export const signupUser = async (req, res) => {
     }
 };
 
-export const verifyOTP=async (req, res) => {
+export const verify=async (req, res) => {
   const { userId, otp } = req.body;
   if (!userId || !otp) {
     return res.status(400).json({ message: 'userId and otp are required' });
@@ -72,7 +73,13 @@ export const verifyOTP=async (req, res) => {
       { userId },
       { isEmailVerified: true }
     );
-    return res.status(200).json({ message: 'Email verified successfully' });
+    return res.status(200).json({ 
+        success: true,
+        data : {
+            userId: userId,
+            isEmailVerified: true
+        },
+        message: 'Email verified successfully' });
   }
   return res.status(400).json({ message: 'Invalid or expired OTP' });
 }
