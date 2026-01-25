@@ -1,7 +1,9 @@
+
 import { redis, connectRedis } from '../config/redis.js';
 import transporter from '../config/email.js';
+import { OTPEXPIRY, OTP_WINDOW, OTP_LIMIT } from './constants.js';
+import User from '../models/user.models.js';
 
-const OTPEXPIRY = 300; // 5 minutes
 
 const generateOTP = () =>
   Math.floor(100000 + Math.random() * 900000).toString();
@@ -12,6 +14,7 @@ export const sendOTP = async (userId, email) => {
   const otp = generateOTP();
   try {
     await connectRedis();
+
     // Store OTP in Redis with expiry
     await redis.set(`otp:${userId}`, otp, 'EX', OTPEXPIRY);
     console.log(`Generated OTP for user ${userId}: ${otp}`);
@@ -38,6 +41,9 @@ export const sendOTP = async (userId, email) => {
 export const verifyOTP = async (userId, otp) => {
   try {
     await connectRedis();
+
+    // Check OTP request count
+   
     const storedOtp = await redis.get(`otp:${userId}`);
     if (storedOtp && storedOtp === otp) {
       await redis.del(`otp:${userId}`); // Remove OTP after successful verification
