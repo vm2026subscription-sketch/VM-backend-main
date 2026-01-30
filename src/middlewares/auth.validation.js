@@ -2,7 +2,7 @@ import bcrypt from "bcryptjs";
 import User from "../models/user.models.js";
 
 
-const isValidEmail = (email) => typeof email === "string" && email.includes("@");
+export const isValidEmail = (email) => typeof email === "string" && email.includes("@");
 
 export const validateSignup = async (req, res, next) => {
     try {

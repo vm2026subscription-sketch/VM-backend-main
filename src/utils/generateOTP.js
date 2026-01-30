@@ -40,13 +40,10 @@ export const sendOTP = async (userId, email) => {
 // Verify OTP: checks if OTP matches for userId
 export const verifyOTP = async (userId, otp) => {
   try {
-    await connectRedis();
-
-    // Check OTP request count
-   
+    await connectRedis();  
     const storedOtp = await redis.get(`otp:${userId}`);
     if (storedOtp && storedOtp === otp) {
-      await redis.del(`otp:${userId}`); // Remove OTP after successful verification
+      await redis.del(`otp:${userId}`); 
       return { valid: true };
     }
     return { valid: false };
