@@ -1,0 +1,6 @@
+const OTPEXPIRY = 300;
+const OTP_WINDOW = 600; 
+const OTP_LIMIT = 3;
+
+
+export { OTPEXPIRY, OTP_WINDOW, OTP_LIMIT };
