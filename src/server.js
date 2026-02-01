@@ -6,6 +6,7 @@ import morgan from "morgan";
 import { errorHandler } from "./middlewares/errorHandler.js";
 import { connectDB } from "./config/db.js";
 import authRoutes from './routes/auth.routes.js';
+import profileRoutes from './routes/profile.routes.js';
 import cutoffRoutes from './routes/cutoff.routes.js';
 import cookieParser from 'cookie-parser';
 import auth from './middlewares/auth.middleware.js';
@@ -35,7 +36,7 @@ app.get("/health", (req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/cutoffs', cutoffRoutes);
-// app.use(auth);
+// app.use('/api/profile', profileRoutes);
 
 
 app.use(errorHandler);
