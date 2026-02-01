@@ -1,0 +1,256 @@
+@baseUrl = http://localhost:5000
+@apiUrl = {{baseUrl}}/api
+
+### Health Check
+GET {{baseUrl}}/health
+
+### ============================================
+### CUTOFF ENDPOINTS
+### ============================================
+
+### Add a single cutoff record
+POST {{apiUrl}}/cutoffs/add
+Content-Type: application/json
+
+{
+  "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+  "choice_code": "100224210",
+  "course_name": "Computer Science and Engineering",
+  "quota": "G",
+  "category": "OPEN",
+  "rank": 1282,
+  "percentage": 92.74
+}
+
+### Add multiple cutoff records (bulk insert)
+POST {{apiUrl}}/cutoffs/bulk
+Content-Type: application/json
+
+{
+  "cutoffs": [
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100224210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "G",
+      "category": "ST",
+      "rank": 21009,
+      "percentage": 80.06
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100224210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "G",
+      "category": "OBC",
+      "rank": 698,
+      "percentage": 93.89
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100224210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "G",
+      "category": "SEBC",
+      "rank": 1761,
+      "percentage": 92
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100224210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 564,
+      "percentage": 94.25
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100224210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "G",
+      "category": "EWS",
+      "rank": 373,
+      "percentage": 94.9
+    },
+
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100237210",
+      "course_name": "Electronics and Telecommunication Engg",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 1041,
+      "percentage": 93.16
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100237210",
+      "course_name": "Electronics and Telecommunication Engg",
+      "quota": "G",
+      "category": "SC",
+      "rank": 4279,
+      "percentage": 89.37
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100237210",
+      "course_name": "Electronics and Telecommunication Engg",
+      "quota": "G",
+      "category": "OBC",
+      "rank": 1188,
+      "percentage": 92.91
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100237210",
+      "course_name": "Electronics and Telecommunication Engg",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 784,
+      "percentage": 93.66
+    },
+    {
+      "college_name": "Government College of Engineering, Amravati (Government Autonomous)",
+      "choice_code": "100237210",
+      "course_name": "Electronics and Telecommunication Engg",
+      "quota": "L",
+      "category": "ST",
+      "rank": 27376,
+      "percentage": 77.31
+    },
+
+    {
+      "college_name": "Sant Gadge Baba Amravati University, Amravati (University Department)",
+      "choice_code": "100550310",
+      "course_name": "Food Technology",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 9407,
+      "percentage": 85.92
+    },
+    {
+      "college_name": "Sant Gadge Baba Amravati University, Amravati (University Department)",
+      "choice_code": "100550310",
+      "course_name": "Food Technology",
+      "quota": "G",
+      "category": "SC",
+      "rank": 16600,
+      "percentage": 82.12
+    },
+    {
+      "college_name": "Sant Gadge Baba Amravati University, Amravati (University Department)",
+      "choice_code": "100550310",
+      "course_name": "Food Technology",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 9677,
+      "percentage": 85.76
+    },
+
+    {
+      "college_name": "Government College of Engineering, Yavatmal (Government)",
+      "choice_code": "101219110",
+      "course_name": "Civil Engineering",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 7654,
+      "percentage": 87
+    },
+    {
+      "college_name": "Government College of Engineering, Yavatmal (Government)",
+      "choice_code": "101219110",
+      "course_name": "Civil Engineering",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 49945,
+      "percentage": 66.7
+    },
+
+    {
+      "college_name": "Veermata Jijabai Technological Institute (VJTI), Matunga, Mumbai",
+      "choice_code": "301224610",
+      "course_name": "Information Technology",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 11,
+      "percentage": 99.3
+    },
+    {
+      "college_name": "Veermata Jijabai Technological Institute (VJTI), Matunga, Mumbai",
+      "choice_code": "301224610",
+      "course_name": "Information Technology",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 15,
+      "percentage": 98.59
+    },
+
+    {
+      "college_name": "Walchand College of Engineering, Sangli (Government-Aided Autonomous)",
+      "choice_code": "600724610",
+      "course_name": "Information Technology",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 197,
+      "percentage": 95.66
+    },
+
+    {
+      "college_name": "Sardar Patel College of Engineering, Andheri (Government-Aided Autonomous)",
+      "choice_code": "301461210",
+      "course_name": "Mechanical Engineering",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 449,
+      "percentage": 94.63
+    },
+
+    {
+      "college_name": "P. R. Pote Patil College of Engineering & Management, Amravati (Un-Aided Autonomous)",
+      "choice_code": "110724210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "G",
+      "category": "OPEN",
+      "rank": 23855,
+      "percentage": 78.84
+    },
+    {
+      "college_name": "P. R. Pote Patil College of Engineering & Management, Amravati (Un-Aided Autonomous)",
+      "choice_code": "110724210",
+      "course_name": "Computer Science and Engineering",
+      "quota": "L",
+      "category": "OPEN",
+      "rank": 13672,
+      "percentage": 83.58
+    }
+  ]
+}
+
+
+### Get all cutoff records
+GET {{apiUrl}}/cutoffs
+
+### Get cutoffs by college name
+GET {{apiUrl}}/cutoffs/college/Amravati
+
+### Get cutoffs by course name
+GET {{apiUrl}}/cutoffs/course/Computer Science
+
+### Get cutoffs by category (OPEN)
+GET {{apiUrl}}/cutoffs/category/OPEN
+
+### Get cutoffs by category (SC)
+GET {{apiUrl}}/cutoffs/category/SC
+
+### Get cutoffs by category (ST)
+GET {{apiUrl}}/cutoffs/category/ST
+
+### Get cutoffs by category (OBC)
+GET {{apiUrl}}/cutoffs/category/OBC
+
+### Get cutoffs by category (EWS)
+GET {{apiUrl}}/cutoffs/category/EWS
+
+### Get cutoffs by category (SEBC)
+GET {{apiUrl}}/cutoffs/category/SEBC
