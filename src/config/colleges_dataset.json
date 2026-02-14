@@ -1,0 +1,1290 @@
+{
+  "colleges": [
+    {
+      "id": "CLG001",
+      "collegeName": "Indian Institute of Technology, Madras",
+      "shortName": "IIT Madras",
+      "logo": "https://example.com/logos/iit-madras.png",
+      "location": {
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "600036",
+        "address": "IIT Madras, Chennai"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Technology, Chennai",
+      "nirfRanking": {
+        "overall": 1,
+        "engineering": 1,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-44-2257-4802",
+        "email": "info@iitm.ac.in",
+        "fax": "+91-44-2257-0545"
+      },
+      "website": "https://www.iitm.ac.in",
+      "establishedYear": 1959,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electrical Engineering", "Mechanical Engineering", "Civil Engineering", "Aerospace Engineering", "Chemical Engineering"],
+          "duration": "4 years",
+          "eligibility": "JEE Advanced"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Data Science", "Artificial Intelligence", "VLSI Design", "Structural Engineering"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["General Management", "Finance", "Marketing"],
+          "duration": "2 years",
+          "eligibility": "CAT/GMAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Various Engineering and Science disciplines"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "Indian Institute of Technology Madras is a public engineering institute located in Chennai, Tamil Nadu and is one of India's most prestigious universities. It is recognised as an Institute of National Importance by the Government of India. Founded in 1959 with technical and financial assistance from the former government of West Germany, it was the third Indian Institute of Technology that was established by the Government of India through an Act of Parliament, to provide education and research facilities in engineering and technology.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Research Labs", "Incubation Center"],
+      "campusSize": "2.5 km²",
+      "studentStrength": 8000,
+      "facultyCount": 550,
+      "placementRate": 95,
+      "averagePackage": "20 LPA",
+      "highestPackage": "1.8 Cr"
+    },
+    {
+      "id": "CLG002",
+      "collegeName": "Indian Institute of Management, Ahmedabad",
+      "shortName": "IIM Ahmedabad",
+      "logo": "https://example.com/logos/iim-ahmedabad.png",
+      "location": {
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "country": "India",
+        "pincode": "380015",
+        "address": "Vastrapur, Ahmedabad"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Management, Ahmedabad (Autonomous)",
+      "nirfRanking": {
+        "overall": 2,
+        "management": 1,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-79-7152-4600",
+        "email": "admissions@iima.ac.in",
+        "fax": "+91-79-2630-6896"
+      },
+      "website": "https://www.iima.ac.in",
+      "establishedYear": 1961,
+      "accreditation": ["AACSB", "EQUIS", "AMBA"],
+      "coursesAvailable": [
+        {
+          "program": "PGP",
+          "specializations": ["General Management"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PGP-FABM",
+          "specializations": ["Food and Agri-Business Management"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Management Studies"],
+          "duration": "4-5 years",
+          "eligibility": "CAT/GMAT"
+        },
+        {
+          "program": "Executive MBA",
+          "specializations": ["General Management"],
+          "duration": "1 year",
+          "eligibility": "Work Experience"
+        }
+      ],
+      "description": "Indian Institute of Management Ahmedabad (IIM Ahmedabad or IIMA) is a public business school located in Ahmedabad, Gujarat, India. It was the second Indian Institute of Management to be established, after IIM Calcutta. IIM Ahmedabad offers post-graduate, doctoral, and executive education programmes and engages in research and consulting.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Health Center", "Auditorium", "Conference Halls"],
+      "campusSize": "100 acres",
+      "studentStrength": 1200,
+      "facultyCount": 120,
+      "placementRate": 100,
+      "averagePackage": "33 LPA",
+      "highestPackage": "1.15 Cr"
+    },
+    {
+      "id": "CLG003",
+      "collegeName": "Indian Institute of Technology Delhi",
+      "shortName": "IIT Delhi",
+      "logo": "https://example.com/logos/iit-delhi.png",
+      "location": {
+        "city": "Delhi",
+        "state": "Delhi",
+        "country": "India",
+        "pincode": "110016",
+        "address": "Hauz Khas, New Delhi"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Technology Delhi",
+      "nirfRanking": {
+        "overall": 2,
+        "engineering": 2,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-11-2659-1999",
+        "email": "registrar@admin.iitd.ac.in",
+        "fax": "+91-11-2658-1122"
+      },
+      "website": "https://www.iitd.ac.in",
+      "establishedYear": 1961,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics", "Mechanical", "Civil", "Chemical", "Mathematics and Computing"],
+          "duration": "4 years",
+          "eligibility": "JEE Advanced"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Machine Learning", "Power Systems", "Thermal Engineering", "Transportation Engineering"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Management"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Various disciplines"],
+          "duration": "4-6 years",
+          "eligibility": "GATE/NET/INSPIRE"
+        }
+      ],
+      "description": "Indian Institute of Technology Delhi is one of the 23 IITs created to be Centers of Excellence for training, research and development in science, engineering and technology in India. Established as College of Engineering in 1961, the Institute was later declared as an Institution of National Importance under the 'Institutes of Technology (Amendment) Act, 1963'.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Hospital", "Guest House", "Innovation Hub"],
+      "campusSize": "320 acres",
+      "studentStrength": 9000,
+      "facultyCount": 580,
+      "placementRate": 94,
+      "averagePackage": "18 LPA",
+      "highestPackage": "1.5 Cr"
+    },
+    {
+      "id": "CLG004",
+      "collegeName": "Indian Institute of Management, Calcutta",
+      "shortName": "IIM Calcutta",
+      "logo": "https://example.com/logos/iim-calcutta.png",
+      "location": {
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "country": "India",
+        "pincode": "700104",
+        "address": "Diamond Harbour Road, Joka"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Management, Calcutta (Autonomous)",
+      "nirfRanking": {
+        "overall": 3,
+        "management": 3,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-33-2467-8300",
+        "email": "pgpadm@iimcal.ac.in",
+        "fax": "+91-33-2467-8307"
+      },
+      "website": "https://www.iimcal.ac.in",
+      "establishedYear": 1961,
+      "accreditation": ["AACSB", "AMBA"],
+      "coursesAvailable": [
+        {
+          "program": "PGDM",
+          "specializations": ["General Management"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PGDM-BA",
+          "specializations": ["Business Analytics"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Management Research"],
+          "duration": "4-5 years",
+          "eligibility": "CAT/GMAT"
+        },
+        {
+          "program": "Executive PGDM",
+          "specializations": ["Management"],
+          "duration": "15 months",
+          "eligibility": "Work Experience + GMAT"
+        }
+      ],
+      "description": "Indian Institute of Management Calcutta is a public business school located in Joka, Kolkata, West Bengal, India. It was the first Indian Institute of Management to be established. IIM Calcutta offers post-graduate and doctoral level programs along with executive training programs. The institute was declared an Institute of National Importance.",
+      "facilities": ["Knowledge Center", "Hostels", "Sports Facilities", "Medical Center", "Convention Center", "Cafeteria"],
+      "campusSize": "138 acres",
+      "studentStrength": 1400,
+      "facultyCount": 140,
+      "placementRate": 100,
+      "averagePackage": "31 LPA",
+      "highestPackage": "1.02 Cr"
+    },
+    {
+      "id": "CLG005",
+      "collegeName": "Indian Institute of Technology Bombay",
+      "shortName": "IIT Bombay",
+      "logo": "https://example.com/logos/iit-bombay.png",
+      "location": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "400076",
+        "address": "Powai, Mumbai"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Technology Bombay",
+      "nirfRanking": {
+        "overall": 3,
+        "engineering": 3,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-22-2572-2545",
+        "email": "dosa@iitb.ac.in",
+        "fax": "+91-22-2572-3480"
+      },
+      "website": "https://www.iitb.ac.in",
+      "establishedYear": 1958,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electrical", "Mechanical", "Chemical", "Aerospace", "Metallurgical", "Energy Science"],
+          "duration": "4 years",
+          "eligibility": "JEE Advanced"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Computer Science", "Communication Systems", "Manufacturing", "Environmental Engineering"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Management"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Technology"],
+          "duration": "3-6 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "Indian Institute of Technology Bombay is a public research university located in Powai, Mumbai, Maharashtra, India. IIT Bombay was founded in 1958. In 1961, the Parliament decreed IITs as Institutes of National Importance. IIT Bombay is recognised as one of the top engineering colleges in India and has one of the lowest acceptance rates for any engineering college in the country.",
+      "facilities": ["Central Library", "Student Hostels", "Sports Complex", "Hospital", "Swimming Pool", "Startup Incubator"],
+      "campusSize": "550 acres",
+      "studentStrength": 10000,
+      "facultyCount": 600,
+      "placementRate": 96,
+      "averagePackage": "21 LPA",
+      "highestPackage": "2.05 Cr"
+    },
+    {
+      "id": "CLG006",
+      "collegeName": "St. Xavier's College",
+      "shortName": "St. Xavier's Mumbai",
+      "logo": "https://example.com/logos/st-xaviers.png",
+      "location": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "400001",
+        "address": "5, Mahapalika Marg, Mumbai"
+      },
+      "type": "Private",
+      "aided": true,
+      "ownership": "Private (Jesuit Society)",
+      "university": "University of Mumbai",
+      "nirfRanking": {
+        "overall": 5,
+        "college": 2,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-22-2262-3884",
+        "email": "principal@xaviers.edu",
+        "fax": "+91-22-2262-5862"
+      },
+      "website": "https://www.xaviers.edu",
+      "establishedYear": 1869,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "B.A.",
+          "specializations": ["Economics", "History", "Political Science", "Sociology", "Psychology"],
+          "duration": "3 years",
+          "eligibility": "12th Pass"
+        },
+        {
+          "program": "B.Sc.",
+          "specializations": ["Physics", "Chemistry", "Mathematics", "Statistics", "Computer Science", "Microbiology"],
+          "duration": "3 years",
+          "eligibility": "12th Pass with Science"
+        },
+        {
+          "program": "B.Com",
+          "specializations": ["Accounting and Finance", "Banking and Insurance"],
+          "duration": "3 years",
+          "eligibility": "12th Pass"
+        },
+        {
+          "program": "M.A.",
+          "specializations": ["Economics", "Sociology", "Psychology"],
+          "duration": "2 years",
+          "eligibility": "Bachelor's Degree"
+        }
+      ],
+      "description": "St. Xavier's College is an autonomous college run by the Jesuits located in Mumbai, Maharashtra, India. It is one of the most prestigious colleges in Mumbai and is affiliated with the University of Mumbai. The college was established in 1869 by the Society of Jesus and was granted autonomy in 2010. The college offers undergraduate and postgraduate courses in Arts, Science, and Commerce.",
+      "facilities": ["Library", "Laboratories", "Auditorium", "Chapel", "Cafeteria", "Computer Center"],
+      "campusSize": "10 acres",
+      "studentStrength": 7000,
+      "facultyCount": 350,
+      "placementRate": 78,
+      "averagePackage": "6 LPA",
+      "highestPackage": "15 LPA"
+    },
+    {
+      "id": "CLG007",
+      "collegeName": "Loyola College",
+      "shortName": "Loyola Chennai",
+      "logo": "https://example.com/logos/loyola-chennai.png",
+      "location": {
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "600034",
+        "address": "Nungambakkam, Chennai"
+      },
+      "type": "Private",
+      "aided": true,
+      "ownership": "Private (Catholic Diocese)",
+      "university": "University of Madras",
+      "nirfRanking": {
+        "overall": 9,
+        "college": 3,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-44-2817-8200",
+        "email": "info@loyolacollege.edu",
+        "fax": "+91-44-2827-5566"
+      },
+      "website": "https://www.loyolacollege.edu",
+      "establishedYear": 1925,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "B.A.",
+          "specializations": ["English Literature", "Economics", "History", "Journalism"],
+          "duration": "3 years",
+          "eligibility": "12th Pass"
+        },
+        {
+          "program": "B.Sc.",
+          "specializations": ["Physics", "Chemistry", "Mathematics", "Computer Science", "Biotechnology"],
+          "duration": "3 years",
+          "eligibility": "12th Pass with Science"
+        },
+        {
+          "program": "B.Com",
+          "specializations": ["Commerce", "Professional Accounting"],
+          "duration": "3 years",
+          "eligibility": "12th Pass"
+        },
+        {
+          "program": "M.Sc.",
+          "specializations": ["Computer Science", "Physics", "Chemistry", "Mathematics"],
+          "duration": "2 years",
+          "eligibility": "Bachelor's Degree"
+        }
+      ],
+      "description": "Loyola College is a Jesuit institution affiliated with the University of Madras. It was started by the French Jesuit Missionaries and educationists in 1925 to promote higher education in Chennai. In 1978, the Government of Tamil Nadu placed it under the new University of Madras. The college was accredited with an A++ grade by NAAC and was granted autonomous status in 1978.",
+      "facilities": ["Central Library", "Science Labs", "Sports Ground", "Auditorium", "Computer Labs", "Hostel"],
+      "campusSize": "90 acres",
+      "studentStrength": 9000,
+      "facultyCount": 450,
+      "placementRate": 82,
+      "averagePackage": "5.5 LPA",
+      "highestPackage": "14 LPA"
+    },
+    {
+      "id": "CLG008",
+      "collegeName": "BITS Pilani",
+      "shortName": "BITS Pilani",
+      "logo": "https://example.com/logos/bits-pilani.png",
+      "location": {
+        "city": "Pilani",
+        "state": "Rajasthan",
+        "country": "India",
+        "pincode": "333031",
+        "address": "Vidya Vihar Campus, Pilani"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Birla Institute of Technology and Science (Deemed University)",
+      "nirfRanking": {
+        "overall": 30,
+        "engineering": 25,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-1596-242-210",
+        "email": "director@pilani.bits-pilani.ac.in",
+        "fax": "+91-1596-244-183"
+      },
+      "website": "https://www.bits-pilani.ac.in",
+      "establishedYear": 1964,
+      "accreditation": ["NAAC A", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.E.",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Chemical", "Civil", "Electrical and Electronics"],
+          "duration": "4 years",
+          "eligibility": "BITSAT"
+        },
+        {
+          "program": "M.Sc.",
+          "specializations": ["Physics", "Chemistry", "Mathematics", "Biological Sciences", "Economics"],
+          "duration": "2 years",
+          "eligibility": "BITSAT"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Management"],
+          "duration": "2 years",
+          "eligibility": "CAT/GMAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Sciences"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET/BITSAT"
+        }
+      ],
+      "description": "Birla Institute of Technology and Science, Pilani is a deemed university and an Institute of Eminence under the de-novo category. It focuses primarily on higher education and research in engineering and sciences. The main campus is located in Pilani in Rajasthan, India. It has additional campuses in Goa, Hyderabad and Dubai.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Auditorium", "Innovation Center"],
+      "campusSize": "328 acres",
+      "studentStrength": 4500,
+      "facultyCount": 350,
+      "placementRate": 88,
+      "averagePackage": "15 LPA",
+      "highestPackage": "60 LPA"
+    },
+    {
+      "id": "CLG009",
+      "collegeName": "Jadavpur University",
+      "shortName": "JU Kolkata",
+      "logo": "https://example.com/logos/jadavpur-university.png",
+      "location": {
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "country": "India",
+        "pincode": "700032",
+        "address": "188, Raja S.C. Mallick Road"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "State Government",
+      "university": "Jadavpur University",
+      "nirfRanking": {
+        "overall": 14,
+        "engineering": 12,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-33-2414-6666",
+        "email": "registrar@jadavpuruniversity.in",
+        "fax": "+91-33-2413-7121"
+      },
+      "website": "http://www.jaduniv.edu.in",
+      "establishedYear": 1955,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.E.",
+          "specializations": ["Computer Science", "Electronics and Telecommunication", "Mechanical", "Civil", "Chemical", "Production", "Power Engineering"],
+          "duration": "4 years",
+          "eligibility": "WBJEE"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["VLSI", "Structural Engineering", "Thermal Engineering", "Software Engineering"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "M.A.",
+          "specializations": ["English", "History", "Bengali", "International Relations"],
+          "duration": "2 years",
+          "eligibility": "Bachelor's Degree"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Various disciplines"],
+          "duration": "3-5 years",
+          "eligibility": "NET/GATE"
+        }
+      ],
+      "description": "Jadavpur University is a public state university located in Kolkata, West Bengal, India. It was established in 1955 and has two campuses: the main campus at Jadavpur and the new campus at Salt Lake. The university offers undergraduate and postgraduate degrees in engineering, arts, and science. JU is known for its research contributions and its highly competitive admission process.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Medical Center", "Canteen", "Research Centers"],
+      "campusSize": "72 acres",
+      "studentStrength": 10500,
+      "facultyCount": 650,
+      "placementRate": 85,
+      "averagePackage": "10 LPA",
+      "highestPackage": "42 LPA"
+    },
+    {
+      "id": "CLG010",
+      "collegeName": "Christ University",
+      "shortName": "Christ Bangalore",
+      "logo": "https://example.com/logos/christ-university.png",
+      "location": {
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "country": "India",
+        "pincode": "560029",
+        "address": "Hosur Road, Bangalore"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Christ University (Deemed)",
+      "nirfRanking": {
+        "overall": 35,
+        "university": 27,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-80-4012-9000",
+        "email": "mail@christuniversity.in",
+        "fax": "+91-80-4012-9000"
+      },
+      "website": "https://christuniversity.in",
+      "establishedYear": 1969,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "B.A.",
+          "specializations": ["Psychology", "Economics", "Journalism", "English", "Performing Arts"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance Test"
+        },
+        {
+          "program": "B.Sc.",
+          "specializations": ["Computer Science", "Physics", "Chemistry", "Mathematics", "Psychology"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance Test"
+        },
+        {
+          "program": "B.Com",
+          "specializations": ["Commerce", "Professional Accounting"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance Test"
+        },
+        {
+          "program": "BBA",
+          "specializations": ["Business Administration", "Aviation Management", "Logistics"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance Test"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Finance", "Marketing", "HR", "Operations"],
+          "duration": "2 years",
+          "eligibility": "Graduation + Entrance Test"
+        }
+      ],
+      "description": "Christ University, formerly Christ College, is a private deemed university located in Bangalore, Karnataka, India. It was founded in 1969 by the Carmelites of Mary Immaculate. The college was elevated to the status of Deemed to be University in July 2008 under Section 3 of the UGC Act, 1956. Christ University is consistently ranked among the top universities in India.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Auditorium", "Medical Center", "Innovation Lab"],
+      "campusSize": "26 acres",
+      "studentStrength": 22000,
+      "facultyCount": 950,
+      "placementRate": 80,
+      "averagePackage": "6.5 LPA",
+      "highestPackage": "28 LPA"
+    },
+    {
+      "id": "CLG011",
+      "collegeName": "National Institute of Technology, Trichy",
+      "shortName": "NIT Trichy",
+      "logo": "https://example.com/logos/nit-trichy.png",
+      "location": {
+        "city": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "620015",
+        "address": "Tanjore Main Road, Trichy"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "National Institute of Technology, Tiruchirappalli",
+      "nirfRanking": {
+        "overall": 9,
+        "engineering": 8,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-431-250-1801",
+        "email": "registrar@nitt.edu",
+        "fax": "+91-431-250-0133"
+      },
+      "website": "https://www.nitt.edu",
+      "establishedYear": 1964,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Civil", "Electrical and Electronics", "Instrumentation and Control", "Metallurgical and Materials", "Production"],
+          "duration": "4 years",
+          "eligibility": "JEE Main"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Computer Applications", "Communication Systems", "CAD/CAM", "Environmental Engineering"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Administration"],
+          "duration": "2 years",
+          "eligibility": "CAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Sciences"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "National Institute of Technology, Tiruchirappalli is a public technical and research university near the city of Tiruchirappalli in Tamil Nadu, India. NIT Trichy is recognized as an Institute of National Importance by the Government of India. It was ranked among the top 10 engineering institutes in India and is one of the oldest NITs in the country.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Health Center", "Auditorium", "Computer Center"],
+      "campusSize": "800 acres",
+      "studentStrength": 8500,
+      "facultyCount": 520,
+      "placementRate": 91,
+      "averagePackage": "14 LPA",
+      "highestPackage": "52 LPA"
+    },
+    {
+      "id": "CLG012",
+      "collegeName": "Delhi University - St. Stephen's College",
+      "shortName": "St. Stephen's Delhi",
+      "logo": "https://example.com/logos/st-stephens.png",
+      "location": {
+        "city": "Delhi",
+        "state": "Delhi",
+        "country": "India",
+        "pincode": "110007",
+        "address": "Kashmere Gate, Delhi"
+      },
+      "type": "Private",
+      "aided": true,
+      "ownership": "Private (Christian Minority Institution)",
+      "university": "University of Delhi",
+      "nirfRanking": {
+        "overall": 3,
+        "college": 1,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-11-2766-7271",
+        "email": "principal@ststephens.edu",
+        "fax": "+91-11-2766-8470"
+      },
+      "website": "https://www.ststephens.edu",
+      "establishedYear": 1881,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "B.A.",
+          "specializations": ["Economics", "History", "English", "Philosophy", "Political Science"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance Test"
+        },
+        {
+          "program": "B.Sc.",
+          "specializations": ["Physics", "Chemistry", "Mathematics", "Computer Science"],
+          "duration": "3 years",
+          "eligibility": "12th Pass with Science + Entrance Test"
+        },
+        {
+          "program": "M.A.",
+          "specializations": ["Economics", "History"],
+          "duration": "2 years",
+          "eligibility": "Bachelor's Degree"
+        }
+      ],
+      "description": "St. Stephen's College is a constituent college of the University of Delhi located in Delhi, India. The college admits both undergraduates and post-graduates, and awards degrees under the purview of the University of Delhi. Established in 1881, it is the oldest college in Delhi and among the oldest colleges in India. It is widely regarded as one of the most prestigious colleges in India.",
+      "facilities": ["Library", "Chapel", "Auditorium", "Sports Ground", "Computer Lab", "Cafeteria"],
+      "campusSize": "18 acres",
+      "studentStrength": 1500,
+      "facultyCount": 120,
+      "placementRate": 75,
+      "averagePackage": "12 LPA",
+      "highestPackage": "35 LPA"
+    },
+    {
+      "id": "CLG013",
+      "collegeName": "Vellore Institute of Technology",
+      "shortName": "VIT Vellore",
+      "logo": "https://example.com/logos/vit-vellore.png",
+      "location": {
+        "city": "Vellore",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "632014",
+        "address": "Tiruvalam Road, Katpadi"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Vellore Institute of Technology (Deemed)",
+      "nirfRanking": {
+        "overall": 15,
+        "university": 11,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-416-220-2000",
+        "email": "admission@vit.ac.in",
+        "fax": "+91-416-224-3092"
+      },
+      "website": "https://vit.ac.in",
+      "establishedYear": 1984,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Civil", "Chemical", "Biotechnology", "Information Technology"],
+          "duration": "4 years",
+          "eligibility": "VITEEE"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Data Science", "Cyber Security", "VLSI Design", "Embedded Systems"],
+          "duration": "2 years",
+          "eligibility": "VITMEE/GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Finance", "Marketing", "HR", "Operations"],
+          "duration": "2 years",
+          "eligibility": "CAT/XAT/MAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Management"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "Vellore Institute of Technology is a private deemed university located in Vellore, Tamil Nadu, India. Founded in 1984 as Vellore Engineering College, it was deemed a university in 2001. VIT has four campuses across India including Vellore, Chennai, Bhopal, and Amaravati. The university offers undergraduate, postgraduate, and doctoral programs in engineering, technology, and sciences.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Auditorium", "Innovation Center", "Food Courts"],
+      "campusSize": "350 acres",
+      "studentStrength": 35000,
+      "facultyCount": 1800,
+      "placementRate": 86,
+      "averagePackage": "8 LPA",
+      "highestPackage": "41 LPA"
+    },
+    {
+      "id": "CLG014",
+      "collegeName": "Anna University",
+      "shortName": "AU Chennai",
+      "logo": "https://example.com/logos/anna-university.png",
+      "location": {
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "600025",
+        "address": "Sardar Patel Road, Guindy"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "State Government",
+      "university": "Anna University",
+      "nirfRanking": {
+        "overall": 17,
+        "university": 13,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-44-2235-8712",
+        "email": "registrar@annauniv.edu",
+        "fax": "+91-44-2235-2642"
+      },
+      "website": "https://www.annauniv.edu",
+      "establishedYear": 1978,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.E./B.Tech",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Civil", "Electrical and Electronics", "Information Technology"],
+          "duration": "4 years",
+          "eligibility": "TNEA"
+        },
+        {
+          "program": "M.E./M.Tech",
+          "specializations": ["Computer Science", "Embedded Systems", "Structural Engineering", "Power Systems"],
+          "duration": "2 years",
+          "eligibility": "TANCET/GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Administration"],
+          "duration": "2 years",
+          "eligibility": "TANCET"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Technology"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "Anna University is a public state university located in Chennai, Tamil Nadu, India. It was established in 1978 as a unitary university and named after C. N. Annadurai, former Chief Minister of Tamil Nadu. The university has four regional campuses at Chennai, Coimbatore, Madurai, and Tiruchirappalli. Anna University offers programs in various disciplines of engineering and technology.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Health Center", "Convention Center", "Research Parks"],
+      "campusSize": "200 acres",
+      "studentStrength": 12000,
+      "facultyCount": 700,
+      "placementRate": 80,
+      "averagePackage": "6 LPA",
+      "highestPackage": "35 LPA"
+    },
+    {
+      "id": "CLG015",
+      "collegeName": "Symbiosis International University",
+      "shortName": "SIU Pune",
+      "logo": "https://example.com/logos/symbiosis.png",
+      "location": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "412115",
+        "address": "Gram: Lavale, Taluka: Mulshi"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Symbiosis International University (Deemed)",
+      "nirfRanking": {
+        "overall": 45,
+        "university": 35,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-20-2293-7000",
+        "email": "info@siu.edu.in",
+        "fax": "+91-20-2293-7299"
+      },
+      "website": "https://www.siu.edu.in",
+      "establishedYear": 2002,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "BBA",
+          "specializations": ["Business Administration", "International Business"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + SET Exam"
+        },
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics", "Mechanical"],
+          "duration": "4 years",
+          "eligibility": "JEE Main/MHT-CET + SET"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Finance", "Marketing", "Operations", "HR", "International Business"],
+          "duration": "2 years",
+          "eligibility": "CAT/XAT/GMAT + SNAP"
+        },
+        {
+          "program": "LLB",
+          "specializations": ["Law"],
+          "duration": "3 years",
+          "eligibility": "Graduation + SLAT"
+        }
+      ],
+      "description": "Symbiosis International (Deemed University) is a private deemed university located in Pune, Maharashtra, India. Established in 2002, it is part of the Symbiosis Society founded in 1971. The university comprises 15 constituent institutions offering various undergraduate, postgraduate, and doctoral programs in diverse disciplines including management, law, engineering, computer studies, health sciences, and humanities.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Auditorium", "Food Courts", "Innovation Lab"],
+      "campusSize": "300 acres",
+      "studentStrength": 30000,
+      "facultyCount": 1500,
+      "placementRate": 83,
+      "averagePackage": "7.5 LPA",
+      "highestPackage": "30 LPA"
+    },
+    {
+      "id": "CLG016",
+      "collegeName": "Amity University",
+      "shortName": "Amity Noida",
+      "logo": "https://example.com/logos/amity-university.png",
+      "location": {
+        "city": "Noida",
+        "state": "Uttar Pradesh",
+        "country": "India",
+        "pincode": "201313",
+        "address": "Sector 125, Noida"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Amity University (Deemed)",
+      "nirfRanking": {
+        "overall": 42,
+        "university": 32,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-120-4392-000",
+        "email": "info@amity.edu",
+        "fax": "+91-120-243-9202"
+      },
+      "website": "https://www.amity.edu",
+      "establishedYear": 2005,
+      "accreditation": ["NAAC A+"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics", "Mechanical", "Biotechnology", "Information Technology"],
+          "duration": "4 years",
+          "eligibility": "JEE Main/Amity JEE"
+        },
+        {
+          "program": "BBA",
+          "specializations": ["Business Administration", "Aviation"],
+          "duration": "3 years",
+          "eligibility": "12th Pass + Entrance"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Finance", "Marketing", "HR", "International Business"],
+          "duration": "2 years",
+          "eligibility": "CAT/MAT/GMAT"
+        },
+        {
+          "program": "B.Sc.",
+          "specializations": ["Animation", "Hospitality", "Fashion Design", "Psychology"],
+          "duration": "3 years",
+          "eligibility": "12th Pass"
+        }
+      ],
+      "description": "Amity University is a private deemed research university located in Noida, Uttar Pradesh, India. It was established in 2005. The university has several campuses in India and internationally. Amity offers more than 250 programs across various disciplines including engineering, management, law, architecture, journalism, and liberal arts.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Auditorium", "Swimming Pool", "Innovation Center"],
+      "campusSize": "1000 acres",
+      "studentStrength": 30000,
+      "facultyCount": 2500,
+      "placementRate": 78,
+      "averagePackage": "6 LPA",
+      "highestPackage": "25 LPA"
+    },
+    {
+      "id": "CLG017",
+      "collegeName": "Manipal Institute of Technology",
+      "shortName": "MIT Manipal",
+      "logo": "https://example.com/logos/mit-manipal.png",
+      "location": {
+        "city": "Manipal",
+        "state": "Karnataka",
+        "country": "India",
+        "pincode": "576104",
+        "address": "Madhav Nagar, Manipal"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Deemed University)",
+      "university": "Manipal Academy of Higher Education (Deemed)",
+      "nirfRanking": {
+        "overall": 21,
+        "engineering": 18,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-820-292-3000",
+        "email": "director.mit@manipal.edu",
+        "fax": "+91-820-257-1071"
+      },
+      "website": "https://manipal.edu/mit.html",
+      "establishedYear": 1957,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.Tech",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Civil", "Chemical", "Aeronautical", "Automobile", "Information Technology"],
+          "duration": "4 years",
+          "eligibility": "MET/JEE Main"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Data Science", "Robotics", "Structural Engineering", "Power Electronics"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Administration"],
+          "duration": "2 years",
+          "eligibility": "CAT/MAT/XAT"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering and Technology"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "Manipal Institute of Technology is a constituent institute of Manipal Academy of Higher Education located in Manipal, Karnataka, India. MIT has been a pioneering name in the field of technical education since its inception in 1957. The institute offers undergraduate, postgraduate, and doctoral programs in various branches of engineering and technology.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Medical Center", "Auditorium", "Innovation Lab", "Food Courts"],
+      "campusSize": "313 acres",
+      "studentStrength": 7000,
+      "facultyCount": 450,
+      "placementRate": 87,
+      "averagePackage": "8.5 LPA",
+      "highestPackage": "43 LPA"
+    },
+    {
+      "id": "CLG018",
+      "collegeName": "PSG College of Technology",
+      "shortName": "PSG Tech Coimbatore",
+      "logo": "https://example.com/logos/psg-tech.png",
+      "location": {
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "pincode": "641004",
+        "address": "Avinashi Road, Peelamedu"
+      },
+      "type": "Private",
+      "aided": true,
+      "ownership": "Private (Trust)",
+      "university": "Anna University",
+      "nirfRanking": {
+        "overall": 60,
+        "engineering": 48,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-422-257-2177",
+        "email": "principal@psgtech.ac.in",
+        "fax": "+91-422-257-3833"
+      },
+      "website": "https://www.psgtech.edu",
+      "establishedYear": 1951,
+      "accreditation": ["NAAC A++", "NBA"],
+      "coursesAvailable": [
+        {
+          "program": "B.E.",
+          "specializations": ["Computer Science", "Electronics and Communication", "Mechanical", "Civil", "Electrical and Electronics", "Production", "Biomedical"],
+          "duration": "4 years",
+          "eligibility": "TNEA"
+        },
+        {
+          "program": "M.E.",
+          "specializations": ["Computer Science", "VLSI Design", "Manufacturing Engineering", "Power Systems"],
+          "duration": "2 years",
+          "eligibility": "TANCET/GATE"
+        },
+        {
+          "program": "MBA",
+          "specializations": ["Business Administration"],
+          "duration": "2 years",
+          "eligibility": "TANCET"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Engineering"],
+          "duration": "3-5 years",
+          "eligibility": "GATE/NET"
+        }
+      ],
+      "description": "PSG College of Technology is an autonomous, grant-in-aid, private engineering college in Coimbatore, Tamil Nadu, India. Established in 1951, the college is affiliated to Anna University and is managed by the PSG & Sons' Charities Trust. The college offers undergraduate and postgraduate programs in engineering and technology and is known for its strong industry partnerships.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Health Center", "Auditorium", "Incubation Center"],
+      "campusSize": "45 acres",
+      "studentStrength": 7500,
+      "facultyCount": 520,
+      "placementRate": 89,
+      "averagePackage": "7 LPA",
+      "highestPackage": "32 LPA"
+    },
+    {
+      "id": "CLG019",
+      "collegeName": "XLRI - Xavier School of Management",
+      "shortName": "XLRI Jamshedpur",
+      "logo": "https://example.com/logos/xlri.png",
+      "location": {
+        "city": "Jamshedpur",
+        "state": "Jharkhand",
+        "country": "India",
+        "pincode": "831001",
+        "address": "Circuit House Area (East)"
+      },
+      "type": "Private",
+      "aided": false,
+      "ownership": "Private (Jesuit Society)",
+      "university": "XLRI - Xavier School of Management (Autonomous)",
+      "nirfRanking": {
+        "overall": 8,
+        "management": 6,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-657-665-3281",
+        "email": "admissions@xlri.ac.in",
+        "fax": "+91-657-222-7814"
+      },
+      "website": "https://www.xlri.ac.in",
+      "establishedYear": 1949,
+      "accreditation": ["AACSB", "AMBA"],
+      "coursesAvailable": [
+        {
+          "program": "PGDM (BM)",
+          "specializations": ["Business Management"],
+          "duration": "2 years",
+          "eligibility": "XAT"
+        },
+        {
+          "program": "PGDM (HRM)",
+          "specializations": ["Human Resource Management"],
+          "duration": "2 years",
+          "eligibility": "XAT"
+        },
+        {
+          "program": "GMP",
+          "specializations": ["General Management Programme"],
+          "duration": "1 year",
+          "eligibility": "Work Experience + GMAT"
+        },
+        {
+          "program": "Fellow Programme",
+          "specializations": ["Management Research"],
+          "duration": "4-5 years",
+          "eligibility": "XAT/GMAT"
+        }
+      ],
+      "description": "XLRI - Xavier School of Management is a private business management school in Jamshedpur, Jharkhand, India. Founded in 1949 by the Society of Jesus, it is one of the oldest business schools in India. XLRI is known for its Post Graduate Diploma in Management programs in Business Management and Human Resource Management. The institute has been consistently ranked among the top B-schools in India.",
+      "facilities": ["Library", "Hostels", "Sports Complex", "Health Center", "Auditorium", "Computer Labs"],
+      "campusSize": "25 acres",
+      "studentStrength": 800,
+      "facultyCount": 85,
+      "placementRate": 100,
+      "averagePackage": "30 LPA",
+      "highestPackage": "78 LPA"
+    },
+    {
+      "id": "CLG020",
+      "collegeName": "Indian Institute of Science",
+      "shortName": "IISc Bangalore",
+      "logo": "https://example.com/logos/iisc-bangalore.png",
+      "location": {
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "country": "India",
+        "pincode": "560012",
+        "address": "CV Raman Road, Bangalore"
+      },
+      "type": "Government",
+      "aided": false,
+      "ownership": "Central Government",
+      "university": "Indian Institute of Science (Deemed)",
+      "nirfRanking": {
+        "overall": 1,
+        "university": 1,
+        "year": 2021
+      },
+      "contact": {
+        "phone": "+91-80-2293-2001",
+        "email": "regr@iisc.ac.in",
+        "fax": "+91-80-2360-0085"
+      },
+      "website": "https://www.iisc.ac.in",
+      "establishedYear": 1909,
+      "accreditation": ["NAAC A++"],
+      "coursesAvailable": [
+        {
+          "program": "B.S.",
+          "specializations": ["Science (Research)"],
+          "duration": "4 years",
+          "eligibility": "JEE Advanced/KVPY/NEET"
+        },
+        {
+          "program": "M.Tech",
+          "specializations": ["Computational and Data Sciences", "Electronic Systems Engineering", "Signal Processing", "Artificial Intelligence"],
+          "duration": "2 years",
+          "eligibility": "GATE"
+        },
+        {
+          "program": "M.Sc.",
+          "specializations": ["Physics", "Chemistry", "Mathematics", "Ecology"],
+          "duration": "2 years",
+          "eligibility": "IISc Entrance Test/JEST"
+        },
+        {
+          "program": "PhD",
+          "specializations": ["Science and Engineering"],
+          "duration": "4-6 years",
+          "eligibility": "GATE/NET/JEST"
+        }
+      ],
+      "description": "Indian Institute of Science is a public deemed research university for higher education and research in science, engineering, design, and management. Located in Bangalore, Karnataka, it was established in 1909 with active support from Jamsetji Tata and H.H. Sir Krishnaraja Wodeyar IV, the Maharaja of Mysore. IISc is consistently ranked as India's top university and among the world's leading institutions for research.",
+      "facilities": ["Central Library", "Hostels", "Sports Complex", "Health Center", "Supercomputing Center", "Research Labs"],
+      "campusSize": "400 acres",
+      "studentStrength": 3500,
+      "facultyCount": 450,
+      "placementRate": 92,
+      "averagePackage": "23 LPA",
+      "highestPackage": "1.4 Cr"
+    }
+  ],
+  "metadata": {
+    "totalColleges": 20,
+    "dataVersion": "2.0",
+    "lastUpdated": "2024-02-14",
+    "dataSource": "Dummy Dataset for Educational Purposes"
+  }
+}
