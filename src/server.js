@@ -8,6 +8,7 @@ import { connectDB } from "./config/db.js";
 import authRoutes from './routes/auth.routes.js';
 import profileRoutes from './routes/profile.routes.js';
 import cutoffRoutes from './routes/cutoff.routes.js';
+import collegeRoutes from './routes/colleges.routes.js';
 import cookieParser from 'cookie-parser';
 import auth from './middlewares/auth.middleware.js';
 import initDB from './config/sql.js';
@@ -36,6 +37,7 @@ app.get("/health", (req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/cutoffs', cutoffRoutes);
+app.use('/api/colleges', collegeRoutes);
 // app.use('/api/profile', profileRoutes);
 
 
