@@ -231,6 +231,15 @@ Content-Type: application/json
 ### Get all cutoff records
 GET {{apiUrl}}/cutoffs
 
+### Get cutoffs with filters (course, branch, category)
+GET {{apiUrl}}/cutoffs/search?course=Computer&branch=Science&category=OPEN
+
+### Get cutoffs with filters (course and category only)
+GET {{apiUrl}}/cutoffs/search?course=Engineering&category=OBC
+
+### Get cutoffs with filters (branch and category only)
+GET {{apiUrl}}/cutoffs/search?branch=Electronics&category=ST
+
 ### Get cutoffs by college name
 GET {{apiUrl}}/cutoffs/college/Amravati
 

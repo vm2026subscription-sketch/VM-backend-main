@@ -91,6 +91,102 @@ export const getAllCutoffs = async (req, res, next) => {
   }
 };
 
+// Get cutoffs with multiple filters (course, branch, category)
+export const getCutoffsFiltered = async (req, res, next) => {
+  try {
+    const { course, branch, category } = req.query;
+
+    // Build dynamic query
+    let conditions = [];
+    let params = {};
+
+    if (course) {
+      conditions.push(sql`course_name ILIKE ${`%${course}%`}`);
+    }
+
+    if (branch) {
+      conditions.push(sql`course_name ILIKE ${`%${branch}%`}`);
+    }
+
+    if (category) {
+      conditions.push(sql`category = ${category.toUpperCase()}`);
+    }
+
+    // If no filters provided, return all
+    let result;
+    if (conditions.length === 0) {
+      result = await sql`
+        SELECT * FROM cutoffs
+        ORDER BY college_name, course_name, category
+      `;
+    } else {
+      // Combine conditions with AND
+      const whereClause = sql`WHERE ${sql.unsafe(conditions.map((_, i) => `(${i})`).join(' AND '))}`;
+      
+      // Build query dynamically
+      let query = sql`SELECT * FROM cutoffs`;
+      
+      // Apply filters one by one
+      if (course && branch && category) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${course}%`}
+            AND course_name ILIKE ${`%${branch}%`}
+            AND category = ${category.toUpperCase()}
+          ORDER BY college_name, rank
+        `;
+      } else if (course && branch) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${course}%`}
+            AND course_name ILIKE ${`%${branch}%`}
+          ORDER BY college_name, rank
+        `;
+      } else if (course && category) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${course}%`}
+            AND category = ${category.toUpperCase()}
+          ORDER BY college_name, rank
+        `;
+      } else if (branch && category) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${branch}%`}
+            AND category = ${category.toUpperCase()}
+          ORDER BY college_name, rank
+        `;
+      } else if (course) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${course}%`}
+          ORDER BY college_name, rank
+        `;
+      } else if (branch) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE course_name ILIKE ${`%${branch}%`}
+          ORDER BY college_name, rank
+        `;
+      } else if (category) {
+        result = await sql`
+          SELECT * FROM cutoffs
+          WHERE category = ${category.toUpperCase()}
+          ORDER BY college_name, rank
+        `;
+      }
+    }
+
+    res.status(200).json({
+      success: true,
+      count: result.length,
+      data: result
+    });
+  } catch (error) {
+    next(error);
+  }
+};
+
 // Get cutoffs by college name
 export const getCutoffsByCollege = async (req, res, next) => {
   try {

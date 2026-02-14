@@ -3,6 +3,7 @@ import {
   addCutoff,
   addBulkCutoffs,
   getAllCutoffs,
+  getCutoffsFiltered,
   getCutoffsByCollege,
   getCutoffsByCourse,
   getCutoffsByCategory
@@ -16,6 +17,7 @@ router.post('/bulk', addBulkCutoffs);
 
 // GET routes
 router.get('/', getAllCutoffs);
+router.get('/search', getCutoffsFiltered);
 router.get('/college/:college_name', getCutoffsByCollege);
 router.get('/course/:course_name', getCutoffsByCourse);
 router.get('/category/:category', getCutoffsByCategory);
