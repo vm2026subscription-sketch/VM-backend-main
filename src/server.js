@@ -38,7 +38,7 @@ app.get("/health", (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/cutoffs', cutoffRoutes);
 app.use('/api/colleges', collegeRoutes);
-// app.use('/api/profile', profileRoutes);
+app.use('/api/profile', profileRoutes);
 
 
 app.use(errorHandler);
