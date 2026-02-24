@@ -2,7 +2,14 @@ import { neon } from "@neondatabase/serverless";
 
 import "dotenv/config";
 
-export const sql = neon(process.env.DATABASE_URL);
+const { DATABASE_URL } = process.env;
+
+// Only initialize SQL if DATABASE_URL is provided
+export const sql = DATABASE_URL ? neon(DATABASE_URL) : null;
+
+if (!DATABASE_URL) {
+  console.warn("⚠️  DATABASE_URL is not defined - SQL features will be disabled");
+}
 
 const initDB = async () => {
   try {

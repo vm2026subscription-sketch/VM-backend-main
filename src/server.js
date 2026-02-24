@@ -7,11 +7,11 @@ import { errorHandler } from "./middlewares/errorHandler.js";
 import { connectDB } from "./config/db.js";
 import authRoutes from './routes/auth.routes.js';
 import profileRoutes from './routes/profile.routes.js';
-import cutoffRoutes from './routes/cutoff.routes.js';
+// import cutoffRoutes from './routes/cutoff.routes.js';
 import collegeRoutes from './routes/colleges.routes.js';
 import cookieParser from 'cookie-parser';
 import auth from './middlewares/auth.middleware.js';
-import initDB from './config/sql.js';
+// import initDB from './config/sql.js';
 
 const app = express();
 
@@ -35,15 +35,15 @@ app.get("/health", (req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
-app.use('/api/cutoffs', cutoffRoutes);
+// app.use('/api/cutoffs', cutoffRoutes);
 app.use('/api/colleges', collegeRoutes);
 app.use('/api/profile', profileRoutes);
 
 
 app.use(errorHandler);
 
-connectDB(); // comment this if you don't want to connect to DB
-initDB(); // comment this if you don't want to connect to SQL DB
+connectDB(); // Connect to MongoDB
+// initDB(); // comment this if you don't want to connect to SQL DB
 
 
 // process.on('unHandledRejection', async (reason, promise) => {
