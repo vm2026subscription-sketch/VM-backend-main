@@ -1,5 +1,5 @@
+import './config/env.js'; // Load environment variables first
 import express from "express";
-import {config} from "dotenv";
 import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
@@ -13,7 +13,6 @@ import cookieParser from 'cookie-parser';
 import auth from './middlewares/auth.middleware.js';
 import initDB from './config/sql.js';
 
-config();
 const app = express();
 
 app.use(express.json());
