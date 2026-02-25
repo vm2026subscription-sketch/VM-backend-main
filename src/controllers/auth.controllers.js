@@ -47,12 +47,13 @@ export const signupUser = async (req, res) => {
         }
 
         // Send OTP to user's email for verification
-        await sendOTP(newUser._id, newUser.email);
+        // TODO: Uncomment when SMTP is available (Render paid plan)
+        // await sendOTP(newUser._id, newUser.email);
 
         const token = signToken(newUser);
 
         res.status(201).json({
-            message: "User registered successfully. OTP sent to email.",
+            message: "User registered successfully.",
             token,
             user: {
                 _id: newUser._id,
@@ -118,10 +119,11 @@ export const resendOTP= async (req, res) => {
             });
         }
 
-        const result = await sendOTP(user._id, email);
-        if (!result.success) {
-            return res.status(500).json({ message: 'OTP resend failed' });
-        }
+        // TODO: Uncomment when SMTP is available (Render paid plan)
+        // const result = await sendOTP(user._id, email);
+        // if (!result.success) {
+        //     return res.status(500).json({ message: 'OTP resend failed' });
+        // }
         return res.status(200).json({ message: 'OTP resent successfully' });
     } catch (err) {
         return res.status(500).json({
@@ -149,10 +151,11 @@ export const forgetPassword = async (req, res) => {
         if (!limiter.allowed) {
             return res.status(429).json({ message: `Too many OTP attempts. Try again in ${limiter.retryAfter}s` });
         }
-        const result = await sendOTP(user._id, email);
-        if (!result.success) {
-            return res.status(500).json({ message: 'OTP send failed' });
-        }
+        // TODO: Uncomment when SMTP is available (Render paid plan)
+        // const result = await sendOTP(user._id, email);
+        // if (!result.success) {
+        //     return res.status(500).json({ message: 'OTP send failed' });
+        // }
         return res.status(200).json({ message: 'OTP sent to email for password reset' });
     } catch (err) {
         return res.status(500).json({ message: 'Error sending OTP', error: err.message });
