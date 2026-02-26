@@ -20,6 +20,10 @@
           <input type="text" name="title" value="{{ paper.title }}" />
         </div>
         <div class="field">
+          <label>Edition</label>
+          <input type="text" name="edition" value="{{ paper.edition or 'Daily Edition' }}" />
+        </div>
+        <div class="field">
           <label>PDF URL</label>
           <input type="url" name="url" value="{{ paper.link }}" placeholder="https://example.com/paper.pdf" required />
         </div>
