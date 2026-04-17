@@ -11,7 +11,21 @@
           <select name="language" onchange="this.form.submit()" style="flex: 1;">
             <option value="">All Languages</option>
             <option value="English" {% if selected_language == 'English' %}selected{% endif %}>English</option>
+            <option value="Hindi" {% if selected_language == 'Hindi' %}selected{% endif %}>Hindi</option>
+            <option value="Bengali" {% if selected_language == 'Bengali' %}selected{% endif %}>Bengali</option>
+            <option value="Telugu" {% if selected_language == 'Telugu' %}selected{% endif %}>Telugu</option>
             <option value="Marathi" {% if selected_language == 'Marathi' %}selected{% endif %}>Marathi</option>
+            <option value="Tamil" {% if selected_language == 'Tamil' %}selected{% endif %}>Tamil</option>
+            <option value="Urdu" {% if selected_language == 'Urdu' %}selected{% endif %}>Urdu</option>
+            <option value="Gujarati" {% if selected_language == 'Gujarati' %}selected{% endif %}>Gujarati</option>
+            <option value="Kannada" {% if selected_language == 'Kannada' %}selected{% endif %}>Kannada</option>
+            <option value="Malayalam" {% if selected_language == 'Malayalam' %}selected{% endif %}>Malayalam</option>
+            <option value="Odia" {% if selected_language == 'Odia' %}selected{% endif %}>Odia</option>
+            <option value="Punjabi" {% if selected_language == 'Punjabi' %}selected{% endif %}>Punjabi</option>
+            <option value="Assamese" {% if selected_language == 'Assamese' %}selected{% endif %}>Assamese</option>
+            <option value="Maithili" {% if selected_language == 'Maithili' %}selected{% endif %}>Maithili</option>
+            <option value="Nepali" {% if selected_language == 'Nepali' %}selected{% endif %}>Nepali</option>
+            <option value="Sanskrit" {% if selected_language == 'Sanskrit' %}selected{% endif %}>Sanskrit</option>
           </select>
           {% if selected_date %}
             <input type="hidden" name="date" value="{{ selected_date }}" />
