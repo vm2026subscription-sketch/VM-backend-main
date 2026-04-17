@@ -4,8 +4,6 @@ from datetime import datetime
 from dotenv import load_dotenv
 from flask import Flask, flash, jsonify, redirect, render_template, request, session, url_for
 from pymongo import ASCENDING, DESCENDING, MongoClient
-from pymongo.errors import DuplicateKeyError
-from bson.objectid import ObjectId
 from werkzeug.security import check_password_hash, generate_password_hash
 
 load_dotenv()
@@ -55,7 +53,7 @@ def build_paper(form):
         "date": date_str,
         "fileUrl": "",
         "link": url,
-        "edition": (form.get("edition") or "Daily Edition").strip(),
+        "edition": "Daily Edition",
         "pages": "—",
         "size": "—",
         "description": f"Vidyarthi Mitra {language} edition for {date_str}",
@@ -196,7 +194,6 @@ def edit_paper(paper_id):
                     "date": request.form.get("date") or paper["date"],
                     "language": request.form.get("language") or paper["language"],
                     "title": request.form.get("title") or paper["title"],
-                    "edition": request.form.get("edition") or paper.get("edition", "Daily Edition"),
                     "link": url,
                 }
             },
@@ -240,103 +237,6 @@ def api_epapers():
 
     papers = list(epapers_col.find(query, {"_id": 0}).sort("date", DESCENDING).limit(limit_value))
     return jsonify({"items": papers})
-
-
-@app.route("/admins", methods=["GET", "POST"])
-@login_required
-def admins():
-    if request.method == "POST":
-        username = (request.form.get("username") or "").strip()
-        password = request.form.get("password") or ""
-
-        if not username or not password:
-            flash("Username and password are required.")
-            return redirect(url_for("admins"))
-
-        password_hash = generate_password_hash(password)
-        try:
-            admins_col.insert_one({
-                "username": username,
-                "password_hash": password_hash,
-                "createdAt": datetime.utcnow(),
-            })
-            flash("Admin created successfully.")
-        except Exception:
-            flash("Could not create admin (maybe username exists).")
-        return redirect(url_for("admins"))
-
-    # Return admins with string IDs for UI actions
-    existing = []
-    for a in admins_col.find({}, {"password_hash": 0}):
-        existing.append({
-            "id": str(a.get("_id")),
-            "username": a.get("username"),
-            "createdAt": a.get("createdAt"),
-        })
-
-    return render_template("add_admin.html", admins=existing)
-
-
-@app.route("/admins/edit/<admin_id>", methods=["GET", "POST"])
-@login_required
-def edit_admin(admin_id):
-    try:
-        oid = ObjectId(admin_id)
-    except Exception:
-        flash("Invalid admin id.")
-        return redirect(url_for("admins"))
-
-    admin = admins_col.find_one({"_id": oid}, {"password_hash": 0})
-    if not admin:
-        flash("Admin not found.")
-        return redirect(url_for("admins"))
-
-    if request.method == "POST":
-        new_username = (request.form.get("username") or "").strip()
-        new_password = request.form.get("password") or ""
-
-        if not new_username:
-            flash("Username is required.")
-            return redirect(url_for("edit_admin", admin_id=admin_id))
-
-        update = {"username": new_username}
-        if new_password:
-            update["password_hash"] = generate_password_hash(new_password)
-
-        try:
-            admins_col.update_one({"_id": oid}, {"$set": update})
-            flash("Admin updated successfully.")
-        except DuplicateKeyError:
-            flash("Username already exists.")
-
-        return redirect(url_for("admins"))
-
-    # GET - show inline edit form
-    admin_view = {"id": str(admin.get("_id")), "username": admin.get("username"), "createdAt": admin.get("createdAt")}
-    return render_template("edit_admin.html", admin=admin_view)
-
-
-@app.route("/admins/delete/<admin_id>", methods=["POST"])
-@login_required
-def delete_admin(admin_id):
-    try:
-        oid = ObjectId(admin_id)
-    except Exception:
-        flash("Invalid admin id.")
-        return redirect(url_for("admins"))
-
-    total = admins_col.count_documents({})
-    if total <= 1:
-        flash("Cannot delete the last admin.")
-        return redirect(url_for("admins"))
-
-    result = admins_col.delete_one({"_id": oid})
-    if result.deleted_count > 0:
-        flash("Admin deleted.")
-    else:
-        flash("Admin not found.")
-
-    return redirect(url_for("admins"))
 
 
 if __name__ == "__main__":
